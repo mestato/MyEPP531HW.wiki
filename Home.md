@@ -11,3 +11,5 @@ cd mydir
 Don't forget to `spack load bwa`
 
 ### Next Level
+
+[[Day 2 homework]]
