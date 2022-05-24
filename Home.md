@@ -1,5 +1,9 @@
 Welcome to the MyEPP531HW wiki!
 
+* list1
+* list2
+* list3
+
 ## Top Level
 
 Here's my day 1 homework
