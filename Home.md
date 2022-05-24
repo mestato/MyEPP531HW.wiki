@@ -13,3 +13,5 @@ Don't forget to `spack load bwa`
 ### Next Level
 
 [[Day 2 homework]]
+
+Don't forget to read the [bwa manual](http://bio-bwa.sourceforge.net/bwa.shtml)
